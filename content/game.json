@@ -1,0 +1,478 @@
+{
+  "name": "Monster Shooter",
+  "domain": "monstershooter.net",
+  "slug": "monstershooter",
+  "genre": "Action",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/xsdcod55hfd1j1zx2oc1gy0413bd5a5i/",
+  "embedSource": "GameMonetize - Monster Shooter 3D",
+  "seo": {
+    "title": "Monster Shooter Online - Free Action Game",
+    "description": "Play Monster Shooter online free and test your aim, movement, and survival timing in a quick browser action game.",
+    "keywords": [
+      "Monster Shooter",
+      "Monster Shooter online",
+      "free action game",
+      "browser shooter game",
+      "monster game online",
+      "no download action game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Monster Shooter Online",
+    "heroSubtitle": "Move, aim, and clear each wave with controlled shots and smart spacing.",
+    "lede": "Monster Shooter is a free browser action game about awareness, movement, and clean aim. The goal is simple: keep enough space, react to incoming threats, and complete each round without downloading anything.",
+    "stats": [
+      {
+        "value": "Quick",
+        "label": "Browser Play"
+      },
+      {
+        "value": "Focused",
+        "label": "Skill Loop"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Access"
+      }
+    ],
+    "about": {
+      "kicker": "What is Monster Shooter?",
+      "headline": "A focused browser action game with simple goals.",
+      "paragraph1": "Monster Shooter is a free browser action game about awareness, movement, and clean aim. The goal is simple: keep enough space, react to incoming threats, and complete each round without downloading anything.",
+      "paragraph2": "The site is built for instant play with clear guidance, practical tips, and no account requirement. Open the game page, learn the core loop, and improve through short repeatable sessions."
+    },
+    "howToPlay": {
+      "headline": "Play Monster Shooter with steady decisions.",
+      "subheading": "Learn the objective, control the pace, and improve one habit at a time."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page and wait for the local game window to load."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Objective",
+        "desc": "Watch the first screen carefully so you know what the game rewards and what to avoid."
+      },
+      {
+        "icon": "refresh",
+        "title": "Play a Test Round",
+        "desc": "Use the opening run to learn controls rather than chasing a perfect result."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Plan the Next Move",
+        "desc": "Stay mobile, aim before committing, and avoid letting enemies surround you. Good play comes from spacing and timing rather than rushing every shot."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Improve and Replay",
+        "desc": "After each attempt, fix one mistake and replay with a clearer plan."
+      }
+    ],
+    "categories": [
+      {
+        "name": "First Wave",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Clean Aim",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Arena Runner",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Wave Clearer",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Survival Expert",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Start from the Play page without installing an app or creating an account."
+      },
+      {
+        "icon": "target",
+        "title": "Clear Skill Loop",
+        "desc": "Every round gives direct feedback so better planning quickly becomes visible."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and Mobile Ready",
+        "desc": "The local wrapper keeps the game framed cleanly across modern browsers."
+      },
+      {
+        "icon": "image",
+        "title": "Readable Game Space",
+        "desc": "The experience focuses on action rounds, aim practice, short survival sessions that are easy to understand after a short first session."
+      },
+      {
+        "icon": "shield",
+        "title": "Responsible Site Copy",
+        "desc": "The surrounding site adds no chat, account system, or user-submitted content."
+      },
+      {
+        "icon": "music",
+        "title": "Short Session Friendly",
+        "desc": "Play for a few minutes, pause at a natural break, and return later without setup."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Monster Shooter?",
+        "a": "Monster Shooter is a free action browser game. It runs through the Play page with no local installation."
+      },
+      {
+        "q": "Is Monster Shooter free?",
+        "a": "Yes. The game page is free to open and does not require a paid account on this site."
+      },
+      {
+        "q": "Does Monster Shooter work on mobile?",
+        "a": "Yes. The game is loaded in a responsive browser frame, though performance depends on the device and connection."
+      },
+      {
+        "q": "How many levels are there?",
+        "a": "The embedded HTML5 game controls its own level count and progression. Use the first few rounds to learn the loop before pushing deeper."
+      },
+      {
+        "q": "Is Monster Shooter appropriate for general audiences?",
+        "a": "The surrounding site avoids chat, accounts, and user-generated content. Parents should still supervise third-party game ads and normal screen time."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No. Open the Play page and start in the browser."
+      }
+    ],
+    "cta": {
+      "headline": "Start a cleaner run now.",
+      "subtext": "Open the game, learn the loop, and improve with each short session."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open Monster Shooter",
+        "desc": "Load the Play page and wait for the game frame to finish."
+      },
+      {
+        "title": "Learn the Controls",
+        "desc": "Use the first attempt to understand movement, timing, and objectives."
+      },
+      {
+        "title": "Replay With a Plan",
+        "desc": "Improve one decision each round instead of rushing."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Is Monster Shooter really free?",
+        "a": "Yes. You can open and play from this site without paying or signing up."
+      },
+      {
+        "q": "What devices can I play on?",
+        "a": "Use a modern desktop, tablet, or mobile browser. Touch and mouse support depend on the embedded game."
+      },
+      {
+        "q": "How does the game work?",
+        "a": "Stay mobile, aim before committing, and avoid letting enemies surround you. Good play comes from spacing and timing rather than rushing every shot."
+      },
+      {
+        "q": "How many levels are there?",
+        "a": "Progression is handled by the embedded game. Expect the challenge to grow as you learn the core loop."
+      },
+      {
+        "q": "Can I play offline?",
+        "a": "No. The page needs an internet connection to load the external HTML5 game."
+      },
+      {
+        "q": "Is my progress saved?",
+        "a": "Any saving depends on the embedded game and browser storage. This site does not require a user profile."
+      },
+      {
+        "q": "Is Monster Shooter safe for children?",
+        "a": "The site adds no chat, no account system, and no in-app purchase flow. Parents should still supervise ads or third-party screens inside the game frame."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No account is required."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Monster Shooter is a free browser action game about awareness, movement, and clean aim. The goal is simple: keep enough space, react to incoming threats, and complete each round without downloading anything.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Use the Play page and wait for the game to load fully."
+      },
+      {
+        "title": "Understand the Goal",
+        "desc": "Check what the game asks you to find, avoid, solve, or complete."
+      },
+      {
+        "title": "Make a Controlled Start",
+        "desc": "Play slowly at first so the controls and hazards become clear."
+      }
+    ],
+    "mechanic": {
+      "title": "Keep Space and Aim Cleanly",
+      "desc": "Stay mobile, aim before committing, and avoid letting enemies surround you. Good play comes from spacing and timing rather than rushing every shot."
+    },
+    "difficultyProgression": "Early attempts teach the basic rhythm. Later progress depends on cleaner timing, better priorities, and fewer repeated mistakes.",
+    "tips": [
+      {
+        "title": "Keep moving",
+        "desc": "Small repositioning makes it harder for enemies to trap you."
+      },
+      {
+        "title": "Aim before firing",
+        "desc": "Controlled shots are more reliable than panicked clicking."
+      },
+      {
+        "title": "Watch the edges",
+        "desc": "Threats often become dangerous when they enter from outside your focus."
+      },
+      {
+        "title": "Create distance",
+        "desc": "Back up before you are surrounded so each shot has room to matter."
+      },
+      {
+        "title": "Replay for rhythm",
+        "desc": "A second attempt usually feels cleaner once you know the pace of the wave."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides & Strategy",
+    "subheading": "Practical guides for playing Monster Shooter with better decisions and less guesswork.",
+    "introParagraph": "Read concise strategy notes, beginner help, and parent-friendly guidance for Monster Shooter. Every article focuses on useful play advice.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Monster Shooter: A Complete Beginner's Guide",
+        "excerpt": "Learn the core loop, controls, and first decisions that make Monster Shooter easier to enjoy from the start.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Monster Shooter?",
+            "paragraphs": [
+              "Monster Shooter is a free browser action game about awareness, movement, and clean aim. The goal is simple: keep enough space, react to incoming threats, and complete each round without downloading anything.",
+              "The best way to approach the game is to watch how each action affects the next one. Strong play comes from steady decisions, not frantic clicking."
+            ]
+          },
+          {
+            "heading": "How to Open the Game",
+            "paragraphs": [
+              "Use the Play page and let the local game window load. The site points to a local wrapper at /game/index.html, which keeps the play experience consistent while the HTML5 game runs inside the page.",
+              "Desktop players can use mouse controls where supported, and mobile players can use touch controls. If the frame takes a moment to appear, wait for the external game assets to finish loading before refreshing."
+            ]
+          },
+          {
+            "heading": "Your First Five Minutes",
+            "paragraphs": [
+              "Focus on the main objective before chasing a perfect score. Learn what the game rewards, what causes failure, and which actions create the most reliable progress.",
+              "Once the first loop feels natural, start applying one improvement at a time. Keep Space and Aim Cleanly becomes easier when you reduce wasted movement and make each decision solve a specific problem."
+            ]
+          },
+          {
+            "heading": "Ready to Play?",
+            "paragraphs": [
+              "Start with a calm first run, then replay with a clearer plan. Short sessions work well because every attempt reveals a better route, safer timing, or smarter choice."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Top Tips and Tricks for Monster Shooter",
+        "excerpt": "Practical advice for cleaner decisions, fewer mistakes, and better results in Monster Shooter.",
+        "category": "Strategy",
+        "readTime": "7 min read",
+        "date": "2026-01-05",
+        "icon": "lightbulb",
+        "sections": [
+          {
+            "heading": "Master the Fundamentals",
+            "paragraphs": [
+              "Good play starts with the basics: understand the goal, keep control simple, and avoid decisions that create avoidable pressure. Monster Shooter rewards players who stay patient and respond to the current situation.",
+              "Before using advanced tactics, repeat the early sections until the core controls feel automatic. That frees attention for planning and helps you notice small mistakes before they become run-ending problems."
+            ]
+          },
+          {
+            "heading": "Think Before You Act",
+            "paragraphs": [
+              "A quick pause often saves more time than a rushed move. Look at the next obstacle, objective, or clue before committing. The strongest choice is the one that keeps future options open.",
+              "When two choices look equal, choose the one with lower risk. Reliable progress matters more than a flashy move that only works when everything goes perfectly."
+            ]
+          },
+          {
+            "heading": "Recognise Patterns Early",
+            "paragraphs": [
+              "Monster Shooter uses repeated situations to teach skill. Once you recognise a pattern, you can react with confidence instead of guessing.",
+              "Pay attention to the moments that cause losses. Most errors come from the same few habits: moving too late, ignoring a safer route, or chasing optional rewards at the wrong time."
+            ]
+          },
+          {
+            "heading": "Advanced Techniques",
+            "paragraphs": [
+              "Small repositioning makes it harder for enemies to trap you.",
+              "Controlled shots are more reliable than panicked clicking."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "game-benefits",
+        "title": "The Cognitive Benefits of Playing Monster Shooter",
+        "excerpt": "How focused browser play can support planning, attention, and calm problem-solving.",
+        "category": "Science",
+        "readTime": "6 min read",
+        "date": "2026-01-10",
+        "icon": "brain",
+        "sections": [
+          {
+            "heading": "Games and the Brain",
+            "paragraphs": [
+              "Games built around action rounds, aim practice, short survival sessions ask the brain to connect action with consequence. Players track goals, risks, and timing while adjusting their plan in real time.",
+              "That active loop differs from passive screen time. The player must observe, decide, act, and review the result. This cycle supports attention and makes even short sessions feel mentally engaging."
+            ]
+          },
+          {
+            "heading": "Problem-Solving",
+            "paragraphs": [
+              "Monster Shooter encourages practical problem-solving because each attempt gives clear feedback. A mistake shows what to change, while a successful run confirms which decision worked.",
+              "This kind of feedback helps players build a useful habit: analyse the situation, choose a plan, and adjust without frustration."
+            ]
+          },
+          {
+            "heading": "Stress Relief",
+            "paragraphs": [
+              "Focused play can create a simple reset during a busy day. A clear goal, short round length, and immediate feedback help attention settle on one task.",
+              "The key is moderation. A short session gives the benefits of concentration without turning the game into a long distraction. Stop after a natural break point and return later with fresh attention."
+            ]
+          },
+          {
+            "heading": "Safe Screen Time",
+            "paragraphs": [
+              "Monster Shooter does not require chat, social posting, or account creation on this site. That keeps the experience centred on play rather than personal sharing.",
+              "Parents should still supervise younger players and use normal screen-time limits. The best use is a brief, active session where the child explains choices and learns from outcomes."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-improve",
+        "title": "How to Get Better at Monster Shooter",
+        "excerpt": "A simple improvement plan for building consistency before chasing high scores.",
+        "category": "Strategy",
+        "readTime": "8 min read",
+        "date": "2026-01-15",
+        "icon": "chart",
+        "sections": [
+          {
+            "heading": "Focus on Consistency",
+            "paragraphs": [
+              "Consistency beats speed. A player who makes steady decisions reaches later sections more often and learns more from each attempt.",
+              "Use the same opening approach for a few runs, then change one detail. This makes improvement visible and prevents random guessing from hiding what actually worked."
+            ]
+          },
+          {
+            "heading": "Analyse Your Mistakes",
+            "paragraphs": [
+              "After a failed run, name the cause before restarting. Common causes include late reactions, weak route choices, poor timing, or ignoring an obvious threat.",
+              "A ten-second review is enough. Identify the mistake, choose a fix, and apply it immediately while the situation is still fresh."
+            ]
+          },
+          {
+            "heading": "Build a Strategy",
+            "paragraphs": [
+              "Threats often become dangerous when they enter from outside your focus.",
+              "Back up before you are surrounded so each shot has room to matter."
+            ]
+          },
+          {
+            "heading": "Practice Regularly",
+            "paragraphs": [
+              "Short regular sessions build skill faster than rare marathon sessions. Ten focused minutes can improve timing, planning, and confidence.",
+              "End on a useful observation rather than a frustrated loss. The next session starts better when you already know what to test."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parents-guide",
+        "title": "Monster Shooter for Families: A Parent's Guide",
+        "excerpt": "What parents should know about browser play, supervision, and healthy limits for Monster Shooter.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "family",
+        "sections": [
+          {
+            "heading": "Is Monster Shooter Suitable for Children?",
+            "paragraphs": [
+              "Monster Shooter can be played directly in the browser on this site without account creation, chat, or user-generated content. That lowers the social risk that often comes with online games.",
+              "The site content is written for general audiences and avoids inappropriate language. Parents should still review the embedded game and use household rules for ads, sound, and play time."
+            ]
+          },
+          {
+            "heading": "What Will My Child Practise?",
+            "paragraphs": [
+              "The game supports planning, attention, and cause-and-effect thinking. Children practise choosing an action, seeing the result, and adjusting their next attempt.",
+              "For best results, ask the child to explain a decision. Talking through a route, clue, or mistake turns play into a small problem-solving exercise."
+            ]
+          },
+          {
+            "heading": "Tips for Healthy Screen Time",
+            "paragraphs": [
+              "Set a clear time limit before play begins. A 15 to 25 minute session is enough for entertainment without letting the game crowd out other activities.",
+              "Keep play in a shared space for younger children. Safe browser play works best when parents can see what is on screen and help children close ads or confusing prompts."
+            ]
+          },
+          {
+            "heading": "Ads, Purchases, and Privacy",
+            "paragraphs": [
+              "This site does not ask children to create an account and does not add in-app purchases to the page experience.",
+              "The embedded game may load third-party assets from its publisher. Parents who want tighter control should use browser privacy tools, family-safe DNS, or supervised device settings."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
